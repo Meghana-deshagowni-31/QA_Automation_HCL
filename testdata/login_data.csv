@@ -1,0 +1,6 @@
+username,password,expected
+meghna,12345,success
+admin,admin123,success
+meghna,wrongpass,error
+wronguser,12345,error
+,,error
